@@ -1,0 +1,14 @@
+# Python dependencies
+
+redis
+celery
+streamlit
+google-generativeai>=0.8.0
+requests
+python-dotenv
+
+
+
+
+# Optional: if you want to use the deprecated google-generativeai library
+# google-generativeai==0.3.2
